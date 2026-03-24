@@ -1,0 +1,210 @@
+.container {
+  padding: 16px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.title {
+  font-size: 11px;
+  color: #4a8a4a;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.formatBox {
+  background: #050f05;
+  border: 1px solid #00ff4122;
+  border-radius: 2px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.formatTitle {
+  font-size: 10px;
+  color: #2a6a2a;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.formatTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.formatTable th {
+  background: #00ff4115;
+  color: #00ff41;
+  padding: 4px 6px;
+  text-align: left;
+  border: 1px solid #00ff4133;
+  letter-spacing: 1px;
+}
+
+.formatTable td {
+  padding: 4px 6px;
+  border: 1px solid #00ff4115;
+  color: #4a8a4a;
+}
+
+.example td {
+  color: #2a5a2a;
+  font-style: italic;
+}
+
+.uploadBtn {
+  display: block;
+  background: #00ff41;
+  color: #000;
+  border-radius: 2px;
+  padding: 10px 16px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 11px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.15s;
+  box-shadow: 0 0 12px #00ff4144;
+}
+
+.uploadBtn:hover {
+  background: #00cc33;
+  box-shadow: 0 0 20px #00ff4166;
+}
+
+.info {
+  text-align: center;
+  color: #2a6a2a;
+  font-size: 12px;
+  padding: 16px 0;
+  letter-spacing: 1px;
+}
+
+.progressBox {
+  padding: 8px 0;
+}
+
+.progressLabel {
+  font-size: 12px;
+  color: #4a8a4a;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.progressBar {
+  height: 4px;
+  background: #0a1a0a;
+  border-radius: 0;
+  overflow: hidden;
+  margin-bottom: 8px;
+  border: 1px solid #00ff4122;
+}
+
+.progressFill {
+  height: 100%;
+  background: #00ff41;
+  transition: width 0.3s ease;
+  box-shadow: 0 0 8px #00ff4188;
+}
+
+.hint {
+  font-size: 10px;
+  color: #2a5a2a;
+  letter-spacing: 0.5px;
+}
+
+.done {
+  padding: 8px 0;
+}
+
+.success {
+  color: #00ff41;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-shadow: 0 0 8px #00ff4166;
+  letter-spacing: 1px;
+}
+
+.failedList {
+  background: #0f0005;
+  border: 1px solid #ff004033;
+  border-radius: 2px;
+  padding: 10px;
+  margin-bottom: 14px;
+  font-size: 11px;
+  color: #ff0040;
+}
+
+.failedList p {
+  margin-bottom: 6px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.failedList ul {
+  padding-left: 14px;
+  line-height: 1.8;
+}
+
+.doneActions {
+  display: flex;
+  gap: 8px;
+}
+
+.error {
+  background: #0f0005;
+  border: 1px solid #ff004033;
+  border-radius: 2px;
+  padding: 12px;
+  font-size: 12px;
+  color: #ff0040;
+}
+
+.error p {
+  margin-bottom: 12px;
+}
+
+.primaryBtn {
+  flex: 1;
+  background: #00ff41;
+  border: none;
+  color: #000;
+  border-radius: 2px;
+  padding: 8px;
+  cursor: pointer;
+  font-size: 11px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 0 10px #00ff4144;
+  transition: all 0.15s;
+}
+
+.primaryBtn:hover {
+  background: #00cc33;
+}
+
+.secondaryBtn {
+  flex: 1;
+  background: transparent;
+  border: 1px solid #1a4a1a;
+  color: #2a6a2a;
+  border-radius: 2px;
+  padding: 8px;
+  cursor: pointer;
+  font-size: 11px;
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.15s;
+}
+
+.secondaryBtn:hover {
+  border-color: #00ff4155;
+  color: #00ff41;
+}

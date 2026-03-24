@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background: #000;
+  color: #a0ffa0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+}
+
+/* ── Map tiles: green military tint ── */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  background: #000;
+}
+
+.leaflet-tile-pane {
+  filter: hue-rotate(95deg) saturate(4) brightness(0.45);
+}
+
+/* ── Popups ── */
+.leaflet-popup-content-wrapper {
+  background: #050f05;
+  color: #a0ffa0;
+  border: 1px solid #00ff4155;
+  border-radius: 4px;
+  box-shadow: 0 0 12px #00ff4122;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.leaflet-popup-tip {
+  background: #050f05;
+}
+
+.leaflet-popup-content {
+  margin: 10px 14px;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff4133;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff4166;
+}

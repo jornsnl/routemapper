@@ -1,0 +1,112 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #050f05;
+  border: 1px solid #00ff4155;
+  border-radius: 4px;
+  padding: 24px;
+  width: 320px;
+  color: #a0ffa0;
+  box-shadow: 0 0 30px #00ff4122, 0 0 60px #00ff410a;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.modal h3 {
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #00ff41;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px #00ff4188;
+}
+
+.modal label {
+  display: block;
+  font-size: 10px;
+  color: #4a8a4a;
+  margin-bottom: 4px;
+  margin-top: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.modal input,
+.modal textarea {
+  width: 100%;
+  background: #000;
+  border: 1px solid #00ff4133;
+  border-radius: 2px;
+  padding: 8px 10px;
+  color: #00ff41;
+  font-size: 13px;
+  font-family: 'Courier New', Courier, monospace;
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.15s;
+}
+
+.modal input:focus,
+.modal textarea:focus {
+  border-color: #00ff41;
+  box-shadow: 0 0 8px #00ff4133;
+}
+
+.modal input::placeholder,
+.modal textarea::placeholder {
+  color: #2a5a2a;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.cancel {
+  background: transparent;
+  border: 1px solid #2a6a2a;
+  color: #4a8a4a;
+  border-radius: 2px;
+  padding: 7px 16px;
+  cursor: pointer;
+  font-size: 11px;
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.15s;
+}
+
+.cancel:hover {
+  border-color: #ff0040;
+  color: #ff0040;
+}
+
+.confirm {
+  background: #00ff41;
+  border: none;
+  color: #000;
+  border-radius: 2px;
+  padding: 7px 16px;
+  cursor: pointer;
+  font-size: 11px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.15s;
+  box-shadow: 0 0 10px #00ff4155;
+}
+
+.confirm:hover {
+  background: #00cc33;
+  box-shadow: 0 0 16px #00ff4177;
+}
